@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "lib": [
+      "ES6"
+    ],
+    "outDir": "build",
+    "rootDir": ".",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "preserveSymlinks": true,
+    "strict": true,
+    "sourceMap": true,
+    "declaration": true,
+    "preserveConstEnums": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "typeRoots": [
+      "./node_modules/@types",
+    ]
+  },
+  "include": [
+    "src/**/*",
+  ],
+  "exclude": [
+    "**/*.d.ts",
+    "node_modules",
+  ],
+}
